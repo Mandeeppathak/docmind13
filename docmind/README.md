@@ -310,12 +310,6 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 
 ---
 
-## 📄 License
-
-[MIT](LICENSE)
-
----
-
 ## 👨‍💻 Author
 
 **Mandeep Pathak**  
@@ -324,3 +318,5 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 ---
 
 > Built with ☕ Java, 🌱 Spring Boot, and 🤖 Gemini AI
+
+
