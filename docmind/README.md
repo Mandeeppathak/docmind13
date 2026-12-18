@@ -72,8 +72,8 @@ User asks question → Keywords extracted → Relevant chunks retrieved
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/docmind.git
-cd docmind
+git clone https://github.com/Mandeeppathak/docmind13.git
+cd docmind13/docmind
 ```
 
 ### 2. Create MySQL database
