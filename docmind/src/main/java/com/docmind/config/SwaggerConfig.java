@@ -16,7 +16,9 @@ public class SwaggerConfig {
                         .title("DocMind API")
                         .description("AI-Powered Document Q&A — RAG system using Gemini")
                         .version("1.0.0")
-                        .contact(new Contact().name("DocMind").email("docmind@example.com")))
+                        .contact(new Contact()
+                                .name("Mandeep Pathak")
+                                .url("https://github.com/Mandeeppathak")))
                 .addSecurityItem(new SecurityRequirement().addList("BearerAuth"))
                 .components(new Components()
                         .addSecuritySchemes("BearerAuth",
